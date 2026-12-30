@@ -2,7 +2,7 @@
 ##Research
 | Article | Description | Date |
 |:----------- |:----------- |:----------- |
-| [Console Chaos: A Campaign Targeting Publicly Exposed Management Interfaces on Fortinet FortiGate Firewalls](https://arcticwolf.com/resources/blog/console-chaos-targets-fortinet-fortigate-firewalls/) | Article by Arctic Wolf Labs. Attackers took over FortiGate firewalls whose management pages were open to the internet. Fortinet later confirmed the vulnerability as CVE-2024-55591. Arctic Wolf thanks me in the article for identifying the campaign and its TTPs. | 2025-01-10 |
+| [Console Chaos: A Campaign Targeting Publicly Exposed Management Interfaces on Fortinet FortiGate Firewalls](https://arcticwolf.com/resources/blog/console-chaos-targets-fortinet-fortigate-firewalls/)<br><small>[Archived copy](https://web.archive.org/web/20261230010428/https://arcticwolf.com/resources/blog/console-chaos-targets-fortinet-fortigate-firewalls/)</small> | Article by Arctic Wolf Labs. Attackers took over FortiGate firewalls whose management pages were open to the internet. Fortinet later confirmed the vulnerability as CVE-2024-55591. Arctic Wolf thanks me in the article for identifying the campaign and its TTPs. | 2025-01-10 |
 
 ##Latest Posts
 | Posts | Description | Date |
